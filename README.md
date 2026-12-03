@@ -405,3 +405,5 @@ The current skater sound assets, cue mappings, volumes and controls are retained
 ## Build0.100.2
 
 New games and practice begin directly on Skate City music. The separate opening credit arrangement is excluded from startup in both soundtrack modes. Course music still waits for the start line. Updated skater samples, foley mappings and music/SFX controls are retained; original audio files remain on disk.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
